@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 2000px;
+}
+
+/* ------------------------------------ */
+/*     Jerarquía de selectores CSS      */
+/*     ID > Class > tipo o etiqueta     */
+/* ------------------------------------ */
+
+/* ---- Propiedad CSS border (bordes) ---- */
+#caja-1 {
+    background-color: orange;
+
+    padding: 20px;
+
+    border-width: 10px;         /* TBLR */
+    /* border-width: 0; */
+
+    /* border-style: solid;
+    border-style: dashed;
+    border-style: dotted;
+    border-style: double;
+    border-style: groove; */
+    border-style: ridge;        /* TBLR */
+    /* border-style: inset;
+    border-style: outset; */
+    /* border-style: none; */
+
+    border-color: magenta;    /* TBLR */
+
+    border-width: 10px 20px 30px;   /* T LR B */
+    border-style: ridge dashed;     /* TB LR */
+    border-color: lightblue lightcoral greenyellow blueviolet;  /* T R B L */
+
+    border-top-color: lightseagreen;
+
+    /* shorthand de border */
+    border: 10px solid purple;
+    border-left: 15px double pink;
+    border-top: 20px groove blue;
+    border-right: 30px dashed green;
+}
+
+
+/* ---- Propiedad CSS background (fondo) ---- */
+#caja-2 {
+    width: 800px;
+    height: 600px;
+
+    /* background-color: navy;
+
+    background-image: url('https://cdn3.iconfinder.com/data/icons/logos-brands-3/24/logo_brand_brands_logos_linux-256.png');
+
+    background-repeat: repeat;
+    background-repeat: repeat-x;
+    background-repeat: repeat-y;
+    background-repeat: no-repeat;
+
+    background-position: right bottom;
+    background-position: right top;
+    background-position: top right;
+    background-position: center right;
+    background-position: right center;
+    background-position: center top;
+    background-position: center center;
+    background-position: center; */
+    /* background-position: 100px 200px; */
+
+    /* background-attachment: scroll; */
+    /* background-attachment: fixed; */
+
+    /* background-size: 300px 350px; */
+    /* background-size: 300px; */
+    /* background-size: 100% 100%; */
+    /* background-size: 70%; */
+
+    /* background-size: cover;
+    background-size: contain; */
+
+    /* shorthand background simple (no incluye al background-size) */
+    background: blueviolet 
+                url('https://cdn3.iconfinder.com/data/icons/logos-brands-3/24/logo_brand_brands_logos_linux-256.png')
+                no-repeat
+                bottom right
+                scroll;
+
+    background-size: 50% 70%;
+
+    /* background-color: red;
+    background: red; */
+}
+
+/* ---- Propiedad CSS background múltiple (fondo múltiples) ---- */
+#caja-3 {
+    /* background-color: cornflowerblue; */
+    background: cornflowerblue;
+
+
+    background-image: url('../imgs/bicho.png'),
+                      url('../imgs/girasol.png'),
+                      url('../imgs/arcoiris.png');
+
+
+    background-repeat: no-repeat, 
+                       no-repeat,
+                       no-repeat;
+
+
+    background-position: 200px 155px,
+                         center,
+                         center;
+
+
+    background-attachment: scroll,
+                           scroll,
+                           scroll;
+
+
+    background-size: 50px,
+                     300px,
+                     100%;
+
+}
+
+.grande {
+    width: 600px;
+    height: 600px;
+}
+
+div {
+    color: white;
+
+    width: 300px;
+    height: 300px;
+
+    font-family: verdana;
+
+    margin: 20px;
+}
+

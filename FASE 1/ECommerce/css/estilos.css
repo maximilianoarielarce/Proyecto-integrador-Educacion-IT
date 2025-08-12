@@ -1,0 +1,223 @@
+
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+
+#logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    padding: 0.3em;
+}
+
+
+#logo img {
+    max-height: 50px;
+    width: auto; 
+    display: block; 
+}
+
+
+
+body, ul, h3, h1, p {
+    margin: 0;
+}
+
+
+
+body {
+    font-family: "Open Sans", sans-serif;
+}
+
+
+header nav {
+    background-color: #2d5c9f;
+    display: flex;
+    justify-content: center;
+    padding: 0.5em 0;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2em;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.95em;
+    display: flex;
+    align-items: center;
+    gap: 0.4em; /* espacio entre ícono y texto */
+    padding: 0.3em 0.5em;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+header nav ul li a:hover {
+    background-color: rgba(255,255,255,0.15);
+}
+
+header nav ul li a i {
+    font-size: 1.1em;
+}
+
+#barra-busqueda {
+    height: 54px;
+    width: 100%;
+    background-color: #2d5c9f;
+    text-align: center;
+    line-height: 54px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* 
+#boton-carrito {
+    height: 54px;
+    width: 5%;
+    background-color:#DAA250;
+    text-align: center;
+    line-height: 54px;
+    font-size: 20px;
+} */
+
+#barra-busqueda form {
+    width: 85%;
+    height: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+#barra-busqueda form label {
+    background-color: white;
+    width: 100px;
+    height: 22px;
+    line-height: 22px;
+    text-align: center;
+    margin-right: 1px;
+/*  display: inline-block; */
+}
+
+#barra-busqueda form input {
+    width: 50%;
+    height: 20px;
+    color: black;
+    margin: 1px;
+}
+
+#barra-busqueda form input[type="submit"] {
+    background-color: white;
+    width: 100px;
+    height: 28px;
+}
+
+
+/* Mis modificaciones */
+
+footer {
+  background-color: #2d5c9f;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  padding: 2em 1em 1em;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2em;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-columna {
+  flex: 1 1 200px;
+}
+
+.footer-columna h4 {
+  margin-bottom: 0.8em;
+  font-size: 1.1em;
+}
+
+.footer-columna ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-columna li {
+  margin-bottom: 0.5em;
+  display: flex;
+  align-items: center;
+}
+
+.footer-columna li img {
+  width: 20px;
+  margin-right: 0.5em;
+}
+
+.footer-columna a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-columna a:hover {
+  text-decoration: underline;
+}
+
+.social-icons {
+  display: flex;
+  gap: 0.7em;
+  margin: 1em 0;
+}
+
+.social-icons i {
+  font-size: 1.3em;
+}
+
+
+.footer-legal {
+  text-align: left;
+  padding-top: 1em;
+  font-size: 0.85em;
+}
+
+.footer-columna h4 {
+  margin-bottom: 0.8em;
+  /* text-transform: uppercase; */
+  border-bottom: 2px solid white;
+  padding-bottom: 5px;
+}
+
+
+
+/* -------------/*
+
+
+ /* footer {
+    background-color:blueviolet;
+    color: white;
+    height: 100px;
+    text-align: center;
+    line-height: 100px;
+    font-size: 11px; */
+
+/* 
+ .centrar {
+    text-align: center;
+} */
